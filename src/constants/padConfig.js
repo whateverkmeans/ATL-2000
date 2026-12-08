@@ -145,7 +145,6 @@ export const PADS_CONFIG = [
     subtext: 'loop on/off',
     file: '/samples/13-fayek-loop.mp3',
     type: 'loop',
-    gain: 0.15, // Adjusted volume to ~50-60% (as requested: 75/50)
     color: 'emerald',
     row: 4,
     col: 1,
